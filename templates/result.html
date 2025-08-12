@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Prediction Result</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+      background: url("https://static.vecteezy.com/system/resources/previews/001/311/554/original/education-and-back-to-school-concept-free-vector.jpg");
+      background-size: cover;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .result-card {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px 60px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      max-width: 90%;
+      width: 400px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      color: #333;
+    }
+
+    .result-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .result-card h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      color: #222;
+    }
+
+    .result-card p {
+      font-size: 1.25rem;
+    }
+
+    .result-card a {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 24px;
+      background: #d4af37;
+      color: #222;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+    }
+
+    .result-card a:hover {
+      background: #b8952a;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="result-card">
+      <h2>Prediction Result</h2>
+      <p>The candidate is: <strong>{{ prediction }}</strong></p>
+      <a href="/">Try Again</a>
+    </div>
+  </div>
+</body>
+</html>
